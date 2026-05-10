@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+.card {
+    @apply bg-green-700 w-full max-w-60 py-10 px-5 flex flex-col gap-4
+    border border-black/15 rounded-2xl
+}
+.button {
+    @apply bg-yellow-400 py-1.5 px-8 text-sm self-start
+}

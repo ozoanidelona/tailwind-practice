@@ -9,14 +9,14 @@
 </head>
 <body>
     <h1 class="text-5xl text-red-500 font-bold">My First Tailwind</h1>
-    <div class="bg-blue-700 py-10 px-6 w-[85%]  max-width 60 mx-auto hover:bg-black hover:translate-y-3 transition-all duration-500 rounded-lg hover:scale-120 shadow-2xl">
+    <div class="bg-blue-700 py-10 px-6 w-1/2  max-width-60 mx-auto flex justify-center items-center flex-col gap-2 hover:bg-black hover:translate-y-3 transition-all duration-500 rounded-lg hover:scale-120 shadow-2xl">
 
         <h2 class="font-bold uppercase text-white text-2xl">heading text</h2>
 
         <p class="text-xs text-white/70">
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugit, fuga.</p>
         <!-- note before adding a decoration to the underline, firdt input the underline code -->
-          <button class="bg-amber-500 py-2 px-8 cursor-pointer">click here</button>
+          <button class="bg-amber-500 py-2 px-8 cursor-pointer ">click here</button>
     </div>
 
     <!-- before adding border color put thr border code -->
@@ -47,6 +47,32 @@
         <div class="bg-blue-400 col-start-1 col-end-3 row-start-1 row-end-2">4</div>
 
         <div class="bg-blue-400 col-start-1 col-end-2 row-start-2 row-end-4">5</div>
+     </div>
+
+     <div class="grid grid-cols-1 gap-4">
+        <div class="card">
+            <h2>About Frontline</h2>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure, aliquid?</p>
+
+            <a href="#" class="button">Learn more</a>
+        </div>
+
+        <div class="card">
+            <h2 class="font-bold">About Frontline</h2>
+
+            <p class="text-sm">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugiat, odio.</p>
+
+            <a href="#" class="button" > learn More</a>
+        </div>
+
+        <div class="card">
+            <h2>About Frontline</h2>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis, animi?</p>
+
+            <a href="#" class="button">Learn More</a>
+        </div>
      </div>
 
 
